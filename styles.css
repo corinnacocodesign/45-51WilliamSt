@@ -15,3 +15,6 @@
 
 /* Position the booking watermark in the lower right only. */
 .booking-page .contact-section::before{background-position:right 4% bottom 24px;background-size:min(58%,600px) auto}@media(max-width:600px){.booking-page .contact-section::before{background-position:right 4% bottom 12px;background-size:80% auto}}
+
+/* Dark heritage footer */
+.footer{background:var(--navy);color:var(--cream)}.footer-bottom{border-top-color:rgba(247,243,236,.28)}.footer a{color:inherit}
