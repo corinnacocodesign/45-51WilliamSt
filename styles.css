@@ -21,3 +21,30 @@
 
 /* Guest voices */
 .guest-reviews{background:var(--sand)}.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.review-card{background:var(--white);border:1px solid var(--line);padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;gap:20px}.review-stars{color:#806344;font-size:21px;letter-spacing:.12em}.empty-star{color:#806344}.review-card blockquote{margin:0;font-family:"Libre Caslon Display",Georgia,serif;font-size:clamp(23px,2.5vw,31px);line-height:1.35;color:var(--navy)}.review-credit{margin:auto 0 0;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}.review-credit span{font-size:11px;letter-spacing:.08em;text-transform:uppercase}@media(max-width:720px){.review-grid{grid-template-columns:1fr}}
+
+/* Brushed antique-gold typography for the italic editorial headings. */
+h2 em,.booking-page .contact-section h1 em{
+  color:#8f662c;
+}
+.contact-section h2 em,.booking-page .contact-section h1 em{
+  color:#dfbb78;
+}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+  h2 em,.booking-page .contact-section h1 em{
+    background-image:linear-gradient(176deg,#74501d 5%,#93692c 25%,#a17b37 46%,#997230 51%,#80602a 73%,#9b732f 96%);
+    background-clip:text;
+    -webkit-background-clip:text;
+    color:transparent;
+    -webkit-text-fill-color:transparent;
+  }
+  .contact-section h2 em,.booking-page .contact-section h1 em{
+    background-image:linear-gradient(176deg,#bd9858 5%,#e0bc79 31%,#ffe0a0 46%,#d5ae6b 52%,#b78e4c 75%,#e8c88b 96%);
+  }
+}
+@media(forced-colors:active){
+  h2 em,.booking-page .contact-section h1 em{
+    background:none;
+    color:CanvasText;
+    -webkit-text-fill-color:CanvasText;
+  }
+}
