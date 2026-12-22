@@ -7,3 +7,5 @@
 /* Supplied property photographs */
 .cell-three{background-image:url('assets/lurgan5.jpg'),linear-gradient(150deg,#6c6b60,#a4a29b);background-position:center 38%}
 .property-photos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:14px}.property-photo{margin:0;min-width:0;background:var(--white);border:1px solid var(--line)}.property-photo a{display:block;overflow:hidden}.property-photo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;transition:opacity .2s}.property-photo a:hover img{opacity:.87}.property-photo figcaption{padding:12px 14px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}@media(max-width:1050px){.property-photos{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:720px){.property-photos{grid-template-columns:repeat(2,minmax(0,1fr))}.property-photo figcaption{padding:9px;font-size:10px}}
+
+.stay-picture{overflow:hidden}.stay-picture>img{width:100%;height:100%;object-fit:cover;object-position:center}.stay-picture.p2>img{object-position:center 25%}.stay-picture.p3>img{filter:brightness(1.12) contrast(1.04) saturate(1.05)}
